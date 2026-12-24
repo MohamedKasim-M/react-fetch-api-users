@@ -1,16 +1,74 @@
-# React + Vite
+# 🚀 Fetch and Display API Data (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive React application that fetches user data from the **JSONPlaceholder API** and displays it using reusable React components.
 
-Currently, two official plugins are available:
+## 🎯 Objective
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+To understand how to fetch API data in React using `useEffect` and `fetch()`, manage application state using `useState`, and dynamically display data using JSX.
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 📡 Fetch user data from a public REST API.
+- ⚛️ Built using React functional components.
+- 🔄 Manage API data using `useState`.
+- ⏳ Display loading state while fetching data.
+- ❌ Handle API errors gracefully.
+- 🧩 Reusable `UserCard` component.
+- 📱 Responsive user interface.
+- 👥 Dynamically display user information.
 
-## Expanding the Oxlint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- ⚛️ React.js
+- 🟨 JavaScript (ES6+)
+- 🎨 CSS3
+- 🌐 Fetch API
+- 🔗 JSONPlaceholder API
+
+## 🔗 API Used
+
+**JSONPlaceholder – Users API**
+
+https://jsonplaceholder.typicode.com/users
+
+## 📂 Project Structure
+
+```text
+task-18-react-fetch-api-users/
+│
+├── public/
+├── src/
+│   ├── components/
+│   │   └── UserCard.jsx
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── package.json
+└── README.md
+```
+
+
+## 📚 React Concepts Learned
+
+- `useState` – Managing user data, loading, and error states.
+- `useEffect` – Fetching API data when the component mounts.
+- `fetch()` – Making HTTP requests.
+- JSX – Rendering dynamic content.
+- Components – Creating reusable UI components.
+- Props – Passing user information between components.
+
+## 🌐 Deployment
+
+Deployed using **Netlify**.
+
+🔗 Live Demo: [Add Your Netlify URL Here]
+
+## 🤝 Connect With Me
+ 💼 LinkedIn : [Mohamed Kasim](https://www.linkedin.com/in/mohamedkasim-m/)
+
+
+---
+
